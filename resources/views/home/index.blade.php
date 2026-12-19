@@ -26,8 +26,14 @@
                 <option @selected(request('transmisi') === $t)>{{ $t }}</option>
             @endforeach
         </select>
+                <select name="bahan_bakar" class="form-select w-auto">
+            <option value="">Semua bahan bakar</option>
+            @foreach (\App\Models\Car::BAHAN_BAKAR as $b)
+                <option @selected(request('bahan_bakar') === $b)>{{ $b }}</option>
+            @endforeach
+        </select>
         <button class="btn btn-primary"><i class="bi bi-search"></i> Cari</button>
-        @if (request()->hasAny(['q', 'merek', 'transmisi']))
+        @if (request()->hasAny(['q', 'merek', 'transmisi', 'bahan_bakar']))
             <a href="{{ route('home') }}" class="btn btn-outline-secondary">Reset</a>
         @endif
     </form>
