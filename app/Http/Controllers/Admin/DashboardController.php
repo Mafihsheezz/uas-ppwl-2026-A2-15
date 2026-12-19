@@ -17,7 +17,7 @@ class DashboardController extends Controller
             'tersedia'       => Car::where('status', 'tersedia')->count(),
             'pesanan_baru'   => Order::where('status', 'Pending')->count(),
             'buyer'          => User::where('role', 'buyer')->count(),
-            'total_nilai_mobil_tersedia' => Car::where('status', 'tersedia')->sum('harga'),
+            'total_nilai_mobil_tersedia' => Car::where('status', 'tersedia')->sum('price'),
         ];
 
         $pesananTerbaru = Order::with('user', 'car.brand')->latest()->take(5)->get();
