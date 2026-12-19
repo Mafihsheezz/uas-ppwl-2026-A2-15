@@ -1,0 +1,14 @@
+.git
+.vercel
+.env
+.env.*
+!.env.example
+database/database.sqlite
+node_modules
+tests
+vendor
+public/storage
+storage/app/private
+storage/logs/*.log
+.omc
+.claude

@@ -25,3 +25,10 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+.vercel
+.env*
+!.env.example
+
+# Cache alat bantu (bukan bagian proyek)
+/.omc
+/.claude

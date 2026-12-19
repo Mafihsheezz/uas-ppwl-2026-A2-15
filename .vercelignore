@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+vendor
+node_modules
+database/database.sqlite
+storage/logs/*.log
+storage/app/private
+storage/framework/sessions/*
+storage/framework/views/*
+storage/framework/cache/data
+public/storage
+tests
+.omc
+.claude
+.git

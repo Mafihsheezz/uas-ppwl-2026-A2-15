@@ -1,4 +1,4 @@
-I-- Database Mobilku (struktur + data contoh), untuk hosting tanpa SSH.
+-- Database Mobilku (struktur + data contoh), untuk hosting tanpa SSH.
 -- Cara pakai: buat database MySQL kosong, buka phpMyAdmin > Import > pilih file ini.
 -- Akun contoh: admin@mobilku.test & buyer@mobilku.test (password sama dengan seeder).
 -- Gambar mobil: jika `php artisan storage:link` tidak bisa dijalankan, buat folder
